@@ -1,4 +1,4 @@
-# AI Usage (`pabloaz10.aiusage`)
+# AiUsage
 
 A harness-agnostic YASB 3 widget that displays your local 5-hour and weekly AI token usage and reset timers directly on your bar and in a popup.
 
@@ -7,7 +7,7 @@ Switch between **Antigravity**, **Claude Code**, **Codex**, and **Other** (custo
 ## Installation
 
 ```powershell
-yasbc addons install https://github.com/Pabloaz10/yasb-aiusage
+yasbc addons install https://github.com/pabloaz10/AiUsage
 ```
 
 Then add `pabloaz10.aiusage` to a bar in your `config.yaml`:
