@@ -1,0 +1,8 @@
+{
+  "id": "pabloaz10.aiusage",
+  "type": "widget",
+  "title": "AI Usage",
+  "description": "Local 5-hour and weekly token usage limits for Antigravity, Claude Code, Codex, and custom AI harnesses",
+  "version": 1,
+  "released": "2026-12-06"
+}
